@@ -9,32 +9,38 @@
 <body>
     <div id="content">
         <header id="header">
-            <h1><!--(1)index.htmlへのリンク追加--><!--(2)icon.pngの画像表示-->アクセサリー専門店　HAPPY</h1>
+            <h1><a href="index.html"><img src="img/icon.png">アクセサリー専門店　HAPPY</a></h1>
             <p>HAPPYではアクセサリー製品の企画、製造、販売、および、関連するサービスの提供を行っています。</p>
             <nav id="menu">
-                <p><!--(3)index.htmlページの各id箇所へのリンク追加-->NEWS GOODS CONTACT </p>
+                <p><a href="index.html#news">NEWS</a> <a href="index.html#goods">GOODS</a> <a
+                        href="index.html#contact">CONTACT</a> </p>
             </nav>
         </header>
         <main>
-            <!--(4)main.pngの画像表示　幅を100%に指定する-->
+            <img src="img/main.png" width="100%">
             <section id="news">
                 <h2>NEWS</h2>
-                <!--(5)２つのニュースを番号なしリストにする-->
+                <ul>
+                    <li>
                         <p>新着商品掲載のお知らせ</p>
+                    </li>
+                    <li>
                         <p>アクセサリー専門店　HAPPYホームページ開設のお知らせ</p>
+                    </li>
+                </ul>
             </section>
             <section id="goods">
                 <h2>GOODS</h2>
                 <h3>ネックレス</h3>
-                 <!--(6)goodsフォルダのnecklace.pngの画像表示をする-->
+                <img src="img/goods/necklace.png">
                 <p>天然石を使用したラグジュアリーな商品です。</p>
                 <h3>指輪</h3>
-                 <!--(7)goodsフォルダのring.pngの画像表示をする-->
+                <img src="img/goods/ring.png">
                 <p>ハンドメイドで世界に１つしかない製品作りにこだわっています。</p>
             </section>
             <section id="contact">
                 <h2>CONTACT</h2>
-                <p><!--(8)contact.htmlへのリンク追加--><strong>こちらのフォーム</strong>からお問い合わせください</p>
+                <p><a href="contact.html"><strong>こちらのフォーム</strong></a>からお問い合わせください</p>
             </section>
         </main>
         <footer id="footer">
