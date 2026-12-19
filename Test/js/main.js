@@ -20,6 +20,21 @@ console.log(typeof true);
 function greet(name) {
 	console.log(name + "さん、こんにちは");
 }
+    const swiper = new Swiper('.swiper', {
+	// Optional parameters
+	loop: true,
+	
+	// If we need pagination
+	pagination: {
+		el: '.swiper-pagination',
+	},
+	
+	// Navigation arrows
+	navigation: {
+		nextEl: '.swiper-button-next',
+		prevEl: '.swiper-button-prev',
+	},
+});
 
 //関数の呼び出し
 greet("山田");
@@ -78,3 +93,4 @@ document.getElementById("header").onclick = headerOnClick;
     };
     //モーダル上で送信ボタンをクリックしたときにmodalSubmit関数を呼び出す
     document.getElementById("modal-submit").onclick = modalSubmit;
+    
