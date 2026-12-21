@@ -11,12 +11,22 @@
 <div id="content">
     <header id="header">
         <h1>WEB SITE</h1>
-        <nav id="menu">
-	<h2>MENU</h2>
-	<a href="index.html#news"  target="_blank"><p>news</p></a>
-	<a href="index.html#blog"><p>blog</p></a>
-	<a href="index.html#footer"><p>contact</p></a>
-        </nav>
+            <div id="humb-open" class="sp-icon"><img src="img/humb-open.png" alt="ハンバーガーメニューを開くアイコン"></div>
+            <nav id="menu">
+                <div id="humb-close" class="sp-icon">
+                    <img src="img/humb-close.png" alt="ハンバーガーメニューを閉じるアイコン">
+                </div>
+                <h2>MENU</h2>
+                <a href="index.html#news">
+                    <p>news</p>
+                </a>
+                <a href="index.html#blog">
+                    <p>blog</p>
+                </a>
+                <a href="index.html#footer">
+                    <p>contact</p>
+                </a>
+            </nav>
     </header>
     <main id="main">
         <h2>MAIN</h2>
@@ -84,8 +94,8 @@
                 <textarea id="comment" rows="10" cols="30" placeholder="お問い合わせ内容を入力して下さい" required></textarea>
             </div>
             <div>
-                <input class="btn btn-outline-dark" type="reset" value="リセット">
-                <input class="btn btn-dark" type="submit" value="送信">
+        <button type="reset" class="btn btn-outline-dark">リセット</button>
+        <button type="button" class="btn btn-dark" id="submit">送信</button>
             </div>
             <div id="modal">
                 <div id="modal-content">
