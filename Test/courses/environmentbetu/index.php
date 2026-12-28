@@ -35,6 +35,7 @@
           <th>TITLE</th>
           <th>L-TIME</th>
           <th>CATEGORY</th>
+          <th>SHOW</th>
         </tr>
         <?php foreach ($courses as $course) { ?>
         <tr>
@@ -42,8 +43,11 @@
           <td><?= htmlspecialchars($course["title"]) ?></td>
           <td><?= htmlspecialchars($course["learning_time"]) ?></td>
           <td><?= htmlspecialchars($course["category_id"]) ?></td>
-        </tr>      
+          <td><a href="show.php?id=<?= htmlspecialchars($course['id']) ?>">SHOW</a></td>
+        </tr>
         <?php } ?>
       </table>
+      <hr>
+      <a href="create.php">CREATE</a>
     </body>
     </html>
